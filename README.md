@@ -5,7 +5,7 @@
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=ravikanthpodili" alt="ravikanthpodili" /></a> </p>
 
-- 🌱 I’m currently learning **Spring, Spring Boot, C, Java, Python**
+- 🌱 I’m currently learning **Data analyst, Excel, Python, Power Bi**
 
 - 📫 How to reach me **podiliravikanth2003@gmail.com**
 
